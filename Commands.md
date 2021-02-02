@@ -15,7 +15,7 @@
  - Return information about the inputted quest
  
  # Stat Commands
- ### !stats *{ITEM_NAME}* - Coming Soon
+ ### !stats *{ITEM_NAME}*
  - Returns important values of the item specified
  
  # Admin Commands
