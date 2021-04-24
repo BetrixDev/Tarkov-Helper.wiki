@@ -2,5 +2,3 @@
 
 # Pages
 - [Commands](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Commands)
-
-- [Data Storing](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Data-Storing)
