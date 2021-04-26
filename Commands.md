@@ -16,7 +16,7 @@
 ```md
 /Bitcoinfarm <int>Gpus <int>Compare-Gpus
 ```
-**Example**: /Bitcoinfarm 50
+**Example**: `/Bitcoinfarm 50`
 - **Gpus**: Amount of GPUS to calculate with
 - **Compare-Gpus**: Use this to display the difference between two different GPU amounts **NOT REQUIRED**
 
