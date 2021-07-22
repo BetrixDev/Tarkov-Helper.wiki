@@ -59,16 +59,6 @@
 
 ![Bar](https://raw.githubusercontent.com/Tarkov-Helper/Image-Database/main/wiki_images/BarImage.png)
 
-### **Dogtag**: Gets the price of a dogtags from its level
-```html
-/Dogtag <int>level
-```
-**Example**: <br> ![Dogtag-Example](https://raw.githubusercontent.com/Tarkov-Helper/Image-Database/main/wiki_images/dogtagr.png)
-
-**Response**: <br> ![Dogtag-Reponse](https://raw.githubusercontent.com/Tarkov-Helper/Image-Database/main/wiki_images/dogtagr.png)
-
-![Bar](https://raw.githubusercontent.com/Tarkov-Helper/Image-Database/main/wiki_images/BarImage.png)
-
 ### **Exchange Rate**: Convert one currency to another
 ```html
 /ExchangeRate <string>currency <int>amount  
