@@ -53,7 +53,7 @@
 ```html
 /Dogtag <int>level
 ```
-**Example**: <br> ![Dogatg-Example](https://raw.githubusercontent.com/Tarkov-Helper/Image-Database/main/wiki_images/dogtagr.png)
+**Example**: <br> ![Dogatg-Example](https://raw.githubusercontent.com/Tarkov-Helper/Image-Database/main/wiki_images/dogtage.png)
 
 **Response**: <br> ![Dogatg-Reponse](https://raw.githubusercontent.com/Tarkov-Helper/Image-Database/main/wiki_images/dogtagr.png)
 
