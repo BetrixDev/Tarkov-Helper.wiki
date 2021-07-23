@@ -4,9 +4,7 @@
 - All inputs are required unless specified by using *<**type**-optional>*
 - If an item input is not specific enough, you may be prompted to [confirm](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Searching#Confirming) your search
 
-# Commands
-
-## General Commands
+# General Commands
 
 ### **Barter**: Calculates the price and profit of a specified barter
 ```html ----- using html for coloring :)
