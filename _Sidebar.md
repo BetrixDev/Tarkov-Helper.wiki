@@ -1,5 +1,5 @@
-# Commands
-### [All Commands](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Commands)
+# [Commands](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Commands)
+### [General Commands](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Commands#general-commands)
 
 # [Searching](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Searching)
 ### [Confirming](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Searching#Confirming)
