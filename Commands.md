@@ -5,17 +5,6 @@
 -   If an item input is not specific enough, you may be prompted to [confirm](https://github.com/BetrixEdits/Tarkov-Helper/wiki/Searching#Confirming) your search
 -   Feel free to copy and pate the command example text and view the response to gain a further understanding of the command
 
-## Table of Contents
-
--   [Economy](#Economy-Commands)
-    -   [Barter](#Barter)
-    -   [Exchange Rate](#Exchange-Rate)
-    -   [Fee](#Fee)
-    -   [Price](#Price)
-    -   [Price Notify](#Price-Notify)
-    -   [Price Per Slot](#Price-Per-Slot)
--   [Items](#Items)
-
 # Economy Commands
 
 ### **Barter** - Calculates the price and profit of a specified barter
